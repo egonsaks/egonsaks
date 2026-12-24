@@ -22,7 +22,7 @@ I moved into software through koodtech (kood/Jõhvi), where I graduated in the t
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/tools-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="images/tools-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/tools-dark.svg">
-  <img src="images/tools-light.svg" width="100%" alt="Claude Code, OpenAI, Java, Spring Boot, TypeScript, Vue, React, PostgreSQL, Docker, AWS">
+  <img src="images/tools-light.svg" alt="Claude Code, OpenAI, Java, Spring Boot, TypeScript, Vue, React, PostgreSQL, Docker, AWS">
 </picture>
 
 ---
