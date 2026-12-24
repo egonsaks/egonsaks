@@ -1,6 +1,6 @@
 <img src="https://komarev.com/ghpvc/?username=EgonSaks&color=red&style=flat" alt="Profile Views" align="right">
 
-Hi 👋 My name is Egon Saks
+## Hi 👋 My name is Egon Saks
 
 **Product Engineer · Full-Stack Software Engineer · Agentic AI** 👨‍💻🤖✨🚀
 
@@ -12,7 +12,7 @@ Comfortable across product, engineering, and business, I thrive in early-stage t
 
 I moved into software through koodtech (kood/Jõhvi), where I graduated in the top 5% of my class, and I'm now studying IT Systems Development at Tallinn University of Technology.
 
-#### [LinkedIn](https://www.linkedin.com/in/egonsaks/) | [Website](https://www.egonsaks.com)
+[LinkedIn](https://www.linkedin.com/in/egonsaks/) · [Website](https://www.egonsaks.com)
 
 ---
 
