@@ -19,8 +19,7 @@ I moved into software through koodtech (kood/Jõhvi), where I graduated in the t
 ### Languages & Tools
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/tools-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="images/tools-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="images/tools-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/tools-dark.svg">
   <img src="images/tools-light.svg" alt="Claude Code, OpenAI, Java, Spring Boot, TypeScript, Vue, React, PostgreSQL, Docker, AWS">
 </picture>
@@ -30,7 +29,7 @@ I moved into software through koodtech (kood/Jõhvi), where I graduated in the t
 <summary>📈 My GitHub Stats</summary>
 <br>
 
-[![Egon's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=egonsaks&count_private=true&include_all_commits=true&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/egonsaks/github-readme-stats#gh-dark-mode-only)
+![Egon's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=egonsaks&count_private=true&include_all_commits=true&show_icons=true&theme=dark#gh-dark-mode-only)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=egonsaks&layout=compact&&theme=dark&show_icons=true)
 </details>
